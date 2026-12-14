@@ -9,5 +9,6 @@
   - [Documentation Conventions](/WrenSecurity/wrensec-docs/wiki/Documentation-Conventions)
 - [Security](/WrenSecurity/wrensec-docs/wiki/Security)
   - [Supply chain security](/WrenSecurity/wrensec-docs/wiki/Supply-Chain-Security)
+  - [Artifact signatures](/WrenSecurity/wrensec-docs/wiki/Artifact-Signatures)
 - [Versioning, Branching, and Tagging](/WrenSecurity/wrensec-docs/wiki/Versioning,-Branching,-and-Tagging)
 - [Working with OIDs](/WrenSecurity/wrensec-docs/wiki/Working-with-OIDs)

@@ -6,3 +6,4 @@ It includes processes, tools, and practices that help reduce vulnerabilities and
 ## Further information
 
 - [Supply chain security](https://github.com/WrenSecurity/wrensec-docs/wiki/Supply-Chain-Security)
+- [Artifact signatures](https://github.com/WrenSecurity/wrensec-docs/wiki/Artifact-Signatures)
